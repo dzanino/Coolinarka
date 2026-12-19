@@ -5,7 +5,7 @@
 Recipe app for iPhone and iPad (https://apps.apple.com/app/id6825835413) and Android (coming soon to Google Play; current availability: https://coolinarka.eu/android.json). Free, with an optional one-time Plus purchase. No account and no ads. Recipes stay on the device and in the user's private iCloud. 14 languages: Slovensky, English, Čeština, Deutsch, Italiano, Polski, Magyar, Español, Français, Português, Українська, हिन्दी, 한국어, 简体中文.
 
 ## Features
-- Saved with one tap: In Instagram, TikTok, Facebook or Safari, tap Share and choose Coolinarka. From WhatsApp you can send a whole chat at once.
+- Saved with one tap: In Instagram, TikTok, Facebook or Safari, tap Share and choose Coolinarka. From WhatsApp you can send a whole chat at once. A recipe that Instagram or Facebook shows only to signed-in users loads once you sign in right in the app.
 - Recipe from video: A video or screen recording becomes a recipe, with speech transcribed right on your phone.
 - From paper and PDF: Photograph a page from a cookbook or notebook, pick several screenshots at once, or a PDF.
 - Weekly meal plan: Plan the whole week, fill empty slots from your favorites and send it all to your shopping list.
@@ -13,7 +13,7 @@ Recipe app for iPhone and iPad (https://apps.apple.com/app/id6825835413) and And
 - Quick search: By name, ingredients or method, regardless of accents.
 - Widget and Siri: The What to cook today widget on your Home and Lock Screen, and Siri: "What should I cook in Coolinarka".
 - Send a recipe as a file: The recipient opens it in Coolinarka with its photo. Your ratings and notes stay out of it.
-- The cover photo you want: Crop, rotate and filters.
+- A recipe in another language: With Plus, translate it into the app language with one tap, right on your phone.
 - iPhone and iPad: Recipes sync through iCloud across devices with the same Apple account.
 - Import and export: Back up your collection or move it to another app.
 - 14 languages: Including the sample recipes and calorie estimates.
