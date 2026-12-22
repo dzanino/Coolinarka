@@ -39,6 +39,20 @@
       big.addEventListener("click", function () { var on = !doc.classList.contains("big"); store.set("ck.big", on ? "1" : "0"); setBig(on); });
     }
   }
+  (function () {
+    var b = $("[data-menu]"), top = $(".top");
+    if (!b || !top) return;
+    var set = function (on) { top.classList.toggle("open", on); b.setAttribute("aria-expanded", String(on)); };
+    b.addEventListener("click", function () { set(!top.classList.contains("open")); });
+    $$(".panel .links a").forEach(function (a) { a.addEventListener("click", function () { set(false); }); });
+    document.addEventListener("click", function (e) { if (!top.contains(e.target)) set(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && top.classList.contains("open")) { set(false); b.focus(); } });
+  })();
+  (function () {
+    var link = $("a[data-download]");
+    if (!link || !/Android/i.test(navigator.userAgent || "")) return;
+    $$("a[data-get]").forEach(function (a) { a.href = link.href.replace(/#.*$/, "") + "#android"; a.textContent = link.textContent; });
+  })();
   var hello = $("[data-greeting]");
   if (hello && D.ui) {
     var h = new Date().getHours();
