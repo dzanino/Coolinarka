@@ -281,7 +281,7 @@
   (function () {
     var ua = navigator.userAgent || "", and = /Android/i.test(ua), ios = !and && (/iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1));
     var a = document.getElementById("android"), i = document.getElementById("ios");
-    if (a && ios) a.hidden = true;
+    if (a && ios && location.hash !== "#android") a.hidden = true;
     if (i && and) i.hidden = true;
   })();
   (function () {
