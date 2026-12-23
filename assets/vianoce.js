@@ -4,8 +4,8 @@
   if (!img) return;
   var css = document.createElement('style');
   css.textContent = '.brand{position:relative}.capica{position:absolute;pointer-events:none;overflow:visible;height:auto}' +
-    '.brand .capica{left:-12px;top:50%;width:40px;margin-top:-33px;transform:rotate(-14deg);transform-origin:50% 90%}' +
-    '.brand:hover .capica{animation:capica .7s ease-in-out}@keyframes capica{30%{transform:rotate(-23deg)}65%{transform:rotate(-7deg)}}' +
+    '.brand .capica{left:-5px;top:50%;width:30px;margin-top:-32.5px;transform:rotate(-32deg);transform-origin:43% 79%}' +
+    '.brand:hover .capica{animation:capica .7s ease-in-out}@keyframes capica{30%{transform:rotate(-39deg)}65%{transform:rotate(-26deg)}}' +
     '@media (prefers-reduced-motion:reduce){.brand:hover .capica{animation:none}}';
   document.head.appendChild(css);
   var ciapka = '<svg class="capica" viewBox="0 0 120 96" aria-hidden="true">' +
