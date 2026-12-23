@@ -4,9 +4,9 @@
   if (!img) return;
   var css = document.createElement('style');
   css.textContent = '.brand{position:relative}.capica{position:absolute;pointer-events:none;overflow:visible;height:auto}' +
-    '.brand .capica{left:-15px;top:50%;width:45px;margin-top:-32px;transform:rotate(-14deg);transform-origin:50% 90%}' +
+    '.brand .capica{left:-12px;top:50%;width:40px;margin-top:-33px;transform:rotate(-14deg);transform-origin:50% 90%}' +
     '.brand:hover .capica{animation:capica .7s ease-in-out}@keyframes capica{30%{transform:rotate(-23deg)}65%{transform:rotate(-7deg)}}' +
-    '@media (max-width:600px){.brand .capica{width:40px;left:-12px;margin-top:-29px}}@media (prefers-reduced-motion:reduce){.brand:hover .capica{animation:none}}';
+    '@media (prefers-reduced-motion:reduce){.brand:hover .capica{animation:none}}';
   document.head.appendChild(css);
   var ciapka = '<svg class="capica" viewBox="0 0 120 96" aria-hidden="true">' +
     '<path d="M20 74C22 42 40 13 66 11c20-1 35 13 40 38-9-9-17-12-24-10 7 10 11 22 12 35z" fill="#D3202B"/>' +
@@ -18,7 +18,12 @@
   if (!foto) return;
   var zdroj = foto.querySelector('source'), obr = foto.querySelector('img'), f = '/assets/chef-vianoce';
   function sada(p) { return f + '-600.' + p + ' 600w, ' + f + '.' + p + ' 900w'; }
-  if (zdroj) zdroj.srcset = sada('avif');
-  obr.srcset = sada('webp');
-  obr.src = f + '.webp';
+  var typ = zdroj && /avif/.test(obr.currentSrc) ? 'avif' : 'webp', skuska = new Image();
+  skuska.onload = function () {
+    if (zdroj) zdroj.srcset = sada('avif');
+    obr.srcset = sada('webp');
+    obr.src = f + '.webp';
+  };
+  skuska.sizes = obr.sizes;
+  skuska.srcset = sada(typ);
 })();
