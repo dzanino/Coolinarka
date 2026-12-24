@@ -1,8 +1,8 @@
 # Coolinarka
 
-> Save recipes from Instagram, TikTok, Facebook, WhatsApp, the web and video. Cook mode, meal plan and shopping list. Free for iPhone and iPad.
+> Save recipes from Instagram, TikTok, Facebook, WhatsApp, the web and video. Cook mode, meal plan and shopping list. Free for iPhone, iPad and Android.
 
-Recipe app for iPhone and iPad (https://apps.apple.com/app/id6825835413) and Android (in testing on Google Play, anyone can join: https://coolinarka.eu/en/stiahnut#android). Free, with an optional one-time Plus purchase. No account and no ads. Recipes stay on the device and in the user's private iCloud. 14 languages: Slovensky, English, Čeština, Deutsch, Italiano, Polski, Magyar, Español, Français, Português, Українська, हिन्दी, 한국어, 简体中文.
+Recipe app for iPhone and iPad (https://apps.apple.com/app/id6825835413) and Android (Google Play: https://play.google.com/store/apps/details?id=sk.sikuta.coolinarka). Free, with an optional one-time Plus purchase. No account and no ads. Recipes stay on the device and in the user's private iCloud. 14 languages: Slovensky, English, Čeština, Deutsch, Italiano, Polski, Magyar, Español, Français, Português, Українська, हिन्दी, 한국어, 简体中文.
 
 ## Features
 - Saved with one tap: In Instagram, TikTok, Facebook or Safari, tap Share and choose Coolinarka. From WhatsApp you can send a whole chat at once. A recipe that Instagram or Facebook shows only to signed-in users loads once you sign in right in the app.
@@ -46,6 +46,6 @@ Recipe app for iPhone and iPad (https://apps.apple.com/app/id6825835413) and And
 - Is there a subscription? No. Plus is a one-time purchase: you pay once, and it can be shared with your family.
 - Does it work with TikTok and Instagram? Yes. In TikTok, Instagram or Facebook, tap Share and choose Coolinarka. When the method is only spoken, the app makes a recipe from a video or screen recording right on your phone.
 - Do I need an account? No. The app has no sign-up, no ads and no tracking. Recipes stay on your device and in your private iCloud.
-- Is Coolinarka available for Android? The Android test is open to anyone with a Google account. The app installs from Google Play and your recipes stay when the final version is released.
+- Is Coolinarka available for Android? For iPhone, iPad and Android, free.
 
 Author: Ján Šikuta (support@coolinarka.eu)
