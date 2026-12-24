@@ -62,12 +62,13 @@
     var box = $("[data-suggest]");
     if (!box || !D.langs || store.get("ck.suggest") === "no") return;
     var ls = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+    ls = [].concat(ls, D.fallback || []);
     for (var i = 0; i < ls.length; i++) {
       var code = String(ls[i]).toLowerCase().slice(0, 2);
       if (code === D.lang) return;
       if (D.langs[code]) {
         var a = $("a", box);
-        a.href = D.langs[code].href; a.textContent = D.langs[code].suggest; a.lang = code;
+        a.href = D.langs[code].href + location.hash; a.textContent = D.langs[code].suggest; a.lang = code;
         box.hidden = false;
         $("button", box).addEventListener("click", function () { store.set("ck.suggest", "no"); box.hidden = true; });
         return;
