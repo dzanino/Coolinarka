@@ -1,6 +1,6 @@
 # Coolinarka
 
-> Recipes from Instagram, Facebook, the web and video in one place. Cook mode, shopping list and online shopping in the store's own language. For iPhone and iPad, free.
+> Save recipes from Instagram, TikTok, Facebook, WhatsApp, the web and video. Cook mode, meal plan and shopping list. Free for iPhone and iPad.
 
 Recipe app for iPhone and iPad (https://apps.apple.com/app/id6825835413) and Android (in testing on Google Play, anyone can join: https://coolinarka.eu/en/stiahnut#android). Free, with an optional one-time Plus purchase. No account and no ads. Recipes stay on the device and in the user's private iCloud. 14 languages: Slovensky, English, Čeština, Deutsch, Italiano, Polski, Magyar, Español, Français, Português, Українська, हिन्दी, 한국어, 简体中文.
 
@@ -8,14 +8,15 @@ Recipe app for iPhone and iPad (https://apps.apple.com/app/id6825835413) and And
 - Saved with one tap: In Instagram, TikTok, Facebook or Safari, tap Share and choose Coolinarka. From WhatsApp you can send a whole chat at once. A recipe that Instagram or Facebook shows only to signed-in users loads once you sign in right in the app.
 - Recipe from video: A video or screen recording becomes a recipe, with speech transcribed right on your phone.
 - From paper and PDF: Photograph a page from a cookbook or notebook, pick several screenshots at once, or a PDF.
-- Weekly meal plan: Plan the whole week, fill empty slots from your favorites and send it all to your shopping list.
-- Sorted: Meal types, tags, favorites and your own collections.
-- Quick search: By name, ingredients or method, regardless of accents.
+- Weekly meal plan: Plan the whole week, fill empty slots from your favorites and send it all to your shopping list. You can plan up to 14 days ahead.
+- Sorted: Meal types, tags, favorites and your own collections. Incomplete recipes are listed separately so you don't forget to finish them.
+- Quick search: By name, ingredients or method, regardless of accents. Leave an ingredient out with a minus: “chicken -cream”.
+- What I have at home: Enter the ingredients you have and the app sorts recipes by how much of each you already own.
 - Widget and Siri: The What to cook today widget on your Home and Lock Screen, and Siri: "What should I cook in Coolinarka".
 - Send a recipe as a file: The recipient opens it in Coolinarka with its photo. Your ratings and notes stay out of it.
 - A recipe in another language: With Plus, translate it into the app language with one tap, right on your phone.
 - iPhone and iPad: Recipes sync through iCloud across devices with the same Apple account.
-- Import and export: Back up your collection or move it to another app.
+- Import and export: Back up your collection, move it to another app, or load recipes from a CSV file or a list of links.
 - 14 languages: Including the sample recipes and calorie estimates.
 - Gluten-free filter: The “Gluten-free” filter hides recipes with ingredients that usually contain gluten. It is a guide based on names, not a guarantee.
 
@@ -26,6 +27,25 @@ Recipe app for iPhone and iPad (https://apps.apple.com/app/id6825835413) and And
 - [Privacy](https://coolinarka.eu/en/privacy)
 - [Terms of use](https://coolinarka.eu/en/terms)
 - [Download](https://coolinarka.eu/en/stiahnut)
-- [Articles](https://coolinarka.eu/en/clanky/)
+- [Articles](https://coolinarka.eu/en/articles/)
+
+## Guides
+- [How to save a recipe from TikTok with ingredients and steps](https://coolinarka.eu/en/articles/save-recipe-from-tiktok): A TikTok recipe soon gets lost in your favorites. How to get it into Coolinarka with Share, what to do when the method is only spoken, and what to check.
+- [Coolinarka, Paprika, Pestle and ReciMe: recipe apps compared](https://coolinarka.eu/en/articles/recipe-apps-compared): Coolinarka, Paprika 4, Pestle and ReciMe: what is free, what the paid version costs and which languages they speak. Checked on 24 December 2026.
+- [Topfen, Paradeiser, Obers: an Austrian recipe in your language with one tap](https://coolinarka.eu/en/articles/translate-austrian-recipe): You find a great recipe on an Austrian site, but Topfen, Paradeiser and Obers mean nothing to you. With Plus, Coolinarka 3.6 translates the recipe into the app language right on your phone. Amounts stay and the original text is one tap away.
+- [Recipes from the family chat: Christmas baking without digging through WhatsApp](https://coolinarka.eu/en/articles/recipes-from-whatsapp-chat): Mum sent the Linzer cookie recipe in March, your sister a link to vanilla crescents in September. How to get the recipes from a family WhatsApp chat into Coolinarka in one go, with photos and the date they arrived.
+- [A weekly meal plan and a week's shopping in ten minutes](https://coolinarka.eu/en/articles/weekly-meal-plan): How to plan breakfasts, lunches and dinners from your own recipes on Sunday, send everything to the shopping list at once and spend the week just cooking.
+- [Cooking without scrolling: ingredients under each step and a timer on the Lock Screen](https://coolinarka.eu/en/articles/cooking-without-scrolling): Cooking from a phone means endless scrolling up and down. In cook mode the ingredients sit right under each step, timers start from the recipe and a step can be read aloud.
+- [Zuzka's spinach from a notebook: how to get a handwritten recipe onto your phone](https://coolinarka.eu/en/articles/handwritten-recipe-to-phone): A spinach recipe that Zuzka wrote in her notebook when she moved out of her mum's home. How to photograph it, let Coolinarka read the handwriting and correct the few words the app reads wrongly.
+- [Jagody aren't strawberries: false friends in shops abroad](https://coolinarka.eu/en/articles/false-friends-in-shops-abroad): Polish jagody are blueberries, Czech dýně is a pumpkin and Hungarian hús is meat. Why a dictionary is not enough when you shop abroad, and how a shopping list that searches in the store's language helps.
+- [Recipe from a video: when the method is only spoken](https://coolinarka.eu/en/articles/recipe-from-video): Reels and short videos often have no recipe in the caption. How to turn a video or screen recording into a recipe with ingredients and steps, with speech transcribed right on your phone.
+- [How to save a recipe from Instagram so you can find it a week later](https://coolinarka.eu/en/articles/save-recipe-from-instagram): Saved posts on Instagram are not a cookbook. How to save a recipe from Instagram, Facebook or the web so you can find it by ingredient, have it without internet and cook from it without scrolling.
+
+## Common questions
+- Is Coolinarka free? Yes. Unlimited recipes, saving, cook mode, the shopping list, the meal plan and backups cost nothing. Plus adds calories, a PDF cookbook and recipe translation.
+- Is there a subscription? No. Plus is a one-time purchase: you pay once, and it can be shared with your family.
+- Does it work with TikTok and Instagram? Yes. In TikTok, Instagram or Facebook, tap Share and choose Coolinarka. When the method is only spoken, the app makes a recipe from a video or screen recording right on your phone.
+- Do I need an account? No. The app has no sign-up, no ads and no tracking. Recipes stay on your device and in your private iCloud.
+- Is Coolinarka available for Android? The Android test is open to anyone with a Google account. The app installs from Google Play and your recipes stay when the final version is released.
 
 Author: Ján Šikuta (support@coolinarka.eu)

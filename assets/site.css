@@ -151,3 +151,7 @@ details.q{background:var(--card);border-radius:18px;margin:10px 0;box-shadow:0 1
 .hra-nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin:18px 0 0}.hra-nav button{border:0;background:none;padding:10px 0;color:var(--accent);font:700 1rem var(--body);cursor:pointer;text-align:left}
 .hra-band .btn{flex:none}.band.hra-band a.btn{color:var(--on-accent)}
 @media(max-width:480px){#hra-form{grid-template-columns:minmax(0,1fr)}#hra-tries b{flex-basis:100%}}
+.qr{display:none}
+@media(min-width:861px) and (hover:hover) and (pointer:fine){.qr{display:flex;align-items:center;gap:16px;margin-top:22px}.qr svg{flex:none;border-radius:12px;box-shadow:0 0 0 1px var(--sep)}.qr p{max-width:22em;font-size:.95rem;color:var(--t2)}}
+.faq{max-width:760px}
+.tabwrap{overflow-x:auto;margin:14px 0}.tabwrap table{border-collapse:collapse;width:100%;min-width:560px;font-size:.95rem;line-height:1.4}.tabwrap th,.tabwrap td{text-align:start;vertical-align:top;padding:12px 14px 12px 0;border-bottom:1px solid var(--sep)}.tabwrap thead th{color:var(--t2);font-size:.85rem}

@@ -48,11 +48,17 @@
     document.addEventListener("click", function (e) { if (!top.contains(e.target)) set(false); });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" && top.classList.contains("open")) { set(false); b.focus(); } });
   })();
-  (function () {
+  function androidButtons() {
     var link = $("a[data-download]");
     if (!link || !/Android/i.test(navigator.userAgent || "")) return;
-    $$("a[data-get]").forEach(function (a) { a.href = link.href.replace(/#.*$/, "") + "#android"; a.textContent = link.textContent; });
-  })();
+    $$("a[data-get]").forEach(function (a) {
+      a.href = link.href.replace(/#.*$/, "") + "#android"; a.textContent = link.textContent; a.removeAttribute("aria-label");
+      var own = $$("a.btn[data-android]", a.parentNode).filter(function (b) { return !b.hidden; });
+      own.forEach(function (b) { b.classList.remove("ghost"); });
+      a.hidden = own.length > 0;
+    });
+  }
+  androidButtons();
   var hello = $("[data-greeting]");
   if (hello && D.ui) {
     var h = new Date().getHours();
@@ -244,7 +250,15 @@
       });
       nx.addEventListener("click", function () { now = i + 1; show(now); });
     });
+    var said = $("[data-copied]", end);
+    $("[data-share]", end).addEventListener("click", function () {
+      var msg = D.ui.shareTitle + ": " + $("[data-score]", end).textContent + "\n" + D.ui.shareUrl;
+      if (navigator.share && matchMedia("(pointer:coarse)").matches) { navigator.share({ text: msg }).catch(function () {}); return; }
+      if (navigator.clipboard) navigator.clipboard.writeText(msg).then(function () { said.textContent = D.ui.copied; }, function () { said.textContent = msg; });
+      else said.textContent = msg;
+    });
     $("[data-again]", end).addEventListener("click", function () {
+      said.textContent = "";
       score = 0; now = 0;
       items.forEach(function (item) {
         $$(".opts button", item).forEach(function (x) { x.disabled = false; x.classList.remove("right", "bad"); });
@@ -265,6 +279,7 @@
       if (!c || typeof c.live !== "boolean") return;
       var state = c.live ? "live" : (c.test === true ? "test" : "soon");
       $$("[data-android]").forEach(function (el) { el.hidden = el.dataset.android !== state; });
+      androidButtons();
       if (c.live && typeof c.url === "string" && /^https:\/\/play\.google\.com\//.test(c.url)) $$("a[data-android=live], a[data-android-link]").forEach(function (a) { a.href = c.url; });
       if (c.live) $$('script[type="application/ld+json"]').forEach(function (s) {
         try {
