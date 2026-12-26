@@ -90,7 +90,7 @@
   }
   function line(item, factor) {
     if (item.a == null) return item.raw;
-    return amount(item.a * factor, item.metric ? "metric" : "") + item.rest;
+    return (item.pre || "") + amount(item.a * factor, item.metric ? "metric" : "") + item.rest;
   }
   (function () {
     var root = $("#save"), R = D.recipe;
