@@ -14,15 +14,15 @@ Recipe app for iPhone and iPad (https://apps.apple.com/app/id6825835413) and And
 - What I have at home: Enter the ingredients you have and the app sorts recipes by how much of each you already own.
 - Widget and Siri: The What to cook today widget on your Home and Lock Screen, and Siri: "What should I cook in Coolinarka".
 - Send a recipe as a file: The recipient opens it in Coolinarka with its photo. Your ratings and notes stay out of it.
-- A recipe in another language: With Plus, translate it into the app language with one tap, right on your phone. It is a machine translation with its own cooking dictionary (on Android now, on iPhone soon), so check the amounts and steps.
+- A recipe in another language: With Plus, translate it into the app language with one tap, right on your phone. It is a machine translation with its own cooking dictionary, so check the amounts and steps.
 - iPhone and iPad: Recipes sync through iCloud across devices with the same Apple account.
 - Import and export: Back up your collection, move it to another app, or load recipes from a CSV file or a list of links.
 - 14 languages: Including the sample recipes and calorie estimates.
 - Gluten-free filter: The “Gluten-free” filter hides recipes with ingredients that usually contain gluten. It is a guide based on names, not a guarantee.
-- With Plus: Daily calorie goal and nutrients in the meal plan, calories right on the recipe cards (on Android now, on iPhone soon).
-- With Plus: Grandma's notebook turns a whole family notebook into recipes and keeps the original page with each one (on Android now, on iPhone soon).
-- With Plus: Values like on a food label: kJ, sugars, saturated fat and salt (on Android now, on iPhone soon).
-- With Plus: Calories in the meal plan, per day and as a weekly average (on Android now, on iPhone soon).
+- With Plus: Daily calorie goal and nutrients in the meal plan, calories right on the recipe cards (from version 3.9).
+- With Plus: Grandma's notebook turns a whole family notebook into recipes and keeps the original page with each one (from version 3.8).
+- With Plus: Values like on a food label: kJ, sugars, saturated fat and salt (from version 3.7).
+- With Plus: Calories in the meal plan, per day and as a weekly average (from version 3.7).
 
 ## Platforms
 - Where to get it: iPhone and iPad: App Store. Mac: App Store, runs the iPad version. Android: Google Play.
