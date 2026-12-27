@@ -340,7 +340,7 @@
       '</div>' +
       '<div data-x="body" style="opacity:.85">Načítavam…</div>' +
       '<label style="display:flex;gap:8px;align-items:flex-start;margin-top:10px;font-size:12.5px;opacity:.75;cursor:pointer">' +
-        '<input type="checkbox" style="margin-top:3px"> Nepočítať návštevy z tohto zariadenia</label>' +
+        '<input type="checkbox" style="margin-top:3px"> Nepočítať návštevy z tohto zariadenia</label>' +
       '<div style="margin-top:8px;font-size:12.5px"><a href="' + GC + '" target="_blank" rel="noopener" style="color:inherit">Podrobná štatistika (GoatCounter) →</a></div>';
     document.body.appendChild(panel);
     panel.querySelector('button').onclick = close;
@@ -355,13 +355,13 @@
       .then(function (j) {
         done = true; clearTimeout(timer);
         if (!panel) return;
-        if (!j) { body.textContent = 'Počty sa nenačítali. Prehliadač ich môže blokovať (napríklad štíty v Brave), podrobná štatistika je na odkaze nižšie.'; return; }
+        if (!j) { body.textContent = 'Počty sa nenačítali. Prehliadač ich môže blokovať (napríklad štíty v Brave), podrobná štatistika je na odkaze nižšie.'; return; }
         body.innerHTML = '<div style="display:grid;grid-template-columns:1fr auto;gap:2px 12px">' +
           '<span>Návštevníci spolu</span><b>' + fmt(j.count_unique || j.count) + '</b>' +
           (j.count_unique ? '<span>Zobrazenia stránok</span><b>' + fmt(j.count) + '</b>' : '') +
           '</div><div style="margin-top:8px;font-size:12px;opacity:.75">Celý web vrátane podstránok, od 15. 11. 2026. Roboty sa nepočítajú.</div>';
       })
-      .catch(function () { done = true; clearTimeout(timer); if (panel) body.textContent = 'Počty sa nenačítali. Prehliadač ich môže blokovať (napríklad štíty v Brave), podrobná štatistika je na odkaze nižšie.'; });
+      .catch(function () { done = true; clearTimeout(timer); if (panel) body.textContent = 'Počty sa nenačítali. Prehliadač ich môže blokovať (napríklad štíty v Brave), podrobná štatistika je na odkaze nižšie.'; });
   }
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
   var clicks = 0, timer = null;
