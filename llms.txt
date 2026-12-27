@@ -2,7 +2,7 @@
 
 > Save recipes from Instagram, TikTok, Facebook, WhatsApp, the web and video. Cook mode, meal plan and shopping list. Free for iPhone, iPad and Android.
 
-Recipe app for iPhone and iPad (https://apps.apple.com/app/id6825835413) and Android (Google Play: https://play.google.com/store/apps/details?id=sk.sikuta.coolinarka). Free, with an optional one-time Plus purchase. No account and no ads. Recipes stay on the device and in the user's private iCloud. 14 languages: Slovensky, English, Čeština, Deutsch, Italiano, Polski, Magyar, Español, Français, Português, Українська, हिन्दी, 한국어, 简体中文.
+Recipe app for iPhone and iPad (https://apps.apple.com/app/id6825835413) and Android (Google Play: https://play.google.com/store/apps/details?id=sk.sikuta.coolinarka). Free, with an optional one-time Plus purchase. No account and no ads. Recipes stay on the device and in the user's private backup (iCloud on iPhone, Google account on Android). Made by Ján Šikuta in Slovakia; not related to Coolinarika, the recipe site and app by Podravka. 14 languages: Slovensky, English, Čeština, Deutsch, Italiano, Polski, Magyar, Español, Français, Português, Українська, हिन्दी, 한국어, 简体中文.
 
 ## Features
 - Saved with one tap: In Instagram, TikTok, Facebook or Safari, tap Share and choose Coolinarka. From WhatsApp you can send a whole chat at once. A recipe that Instagram or Facebook shows only to signed-in users loads once you sign in right in the app.
@@ -19,9 +19,18 @@ Recipe app for iPhone and iPad (https://apps.apple.com/app/id6825835413) and And
 - Import and export: Back up your collection, move it to another app, or load recipes from a CSV file or a list of links.
 - 14 languages: Including the sample recipes and calorie estimates.
 - Gluten-free filter: The “Gluten-free” filter hides recipes with ingredients that usually contain gluten. It is a guide based on names, not a guarantee.
-- With Plus: Grandma's notebook turns a whole family notebook into recipes and keeps the original page with each one (from version 3.8).
-- With Plus: Values like on a food label: kJ, sugars, saturated fat and salt (from version 3.7).
-- With Plus: Calories in the meal plan, per day and as a weekly average (from version 3.7).
+- With Plus: Grandma's notebook turns a whole family notebook into recipes and keeps the original page with each one (on Android now, on iPhone soon).
+- With Plus: Values like on a food label: kJ, sugars, saturated fat and salt (on Android now, on iPhone soon).
+- With Plus: Calories in the meal plan, per day and as a weekly average (on Android now, on iPhone soon).
+
+## Platforms
+- Where to get it: iPhone and iPad: App Store. Mac: App Store, runs the iPad version. Android: Google Play.
+- What you need: iPhone and iPad: iOS or iPadOS 17. Mac: macOS 14 and an Apple M1 chip or later. Android: Android 8.
+- Sync: iPhone, iPad and Mac: Through iCloud, across devices with the same Apple account. Android: No sync between devices.
+- Backup: iPhone, iPad and Mac: Once a week to a file on the device, or by hand at any time. Android: Once a week to a folder you choose, for example on Google Drive.
+- Plus: iPhone, iPad and Mac: Valid for your Apple account, can be shared with your family. Android: Valid for your Google account.
+- Moving your recipes: With a .coolinarka file, from iPhone to Android and back, photos included.
+- Plus does not carry over between the App Store and Google Play. There is no separate Mac or Windows app.
 
 ## Pages
 - [Home](https://coolinarka.eu/en/)
@@ -46,9 +55,10 @@ Recipe app for iPhone and iPad (https://apps.apple.com/app/id6825835413) and And
 
 ## Common questions
 - Is Coolinarka free? Yes. Unlimited recipes, saving, cook mode, the shopping list, the meal plan and backups cost nothing. Plus adds calories, a PDF cookbook and recipe translation.
-- Is there a subscription? No. Plus is a one-time purchase: you pay once, and it can be shared with your family.
+- Is there a subscription? No. Plus is a one-time purchase: you pay once. On the App Store it can also be shared with your family.
 - Does it work with TikTok and Instagram? Yes. In TikTok, Instagram or Facebook, tap Share and choose Coolinarka. When the method is only spoken, the app makes a recipe from a video or screen recording right on your phone.
-- Do I need an account? No. The app has no sign-up, no ads and no tracking. Recipes stay on your device and in your private iCloud.
-- Is Coolinarka available for Android? For iPhone, iPad and Android, free.
+- Do I need an account? No. The app has no sign-up, no ads and no tracking. Recipes stay on your device and in your private backup: iCloud on iPhone, your Google account on Android.
+- Is Coolinarka available for Android? Yes, it is on Google Play and does the same as on iPhone. Recipes do not sync between iPhone and Android by themselves, you move them with a single file. Plus is bought separately in each store.
+- Why does the App Store list collected data if the app does not track? It is only technical diagnostics from the Google ML Kit library, which translates recipes on your phone and, on Android, reads text from photos. It is not linked to you. Your recipes and photos are not sent anywhere.
 
 Author: Ján Šikuta (support@coolinarka.eu)
