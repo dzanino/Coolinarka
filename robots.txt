@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://coolinarka.eu/sitemap.xml
+Sitemap: https://coolinarka.eu/sitemap.txt
